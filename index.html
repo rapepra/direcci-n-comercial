@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#142d4e">
+    <meta
+      name="description"
+      content="Test interactivo de 200 preguntas sobre gestión del cliente por valor, Tema 6."
+    >
+    <title>Test Tema 6 · Gestión del cliente por valor</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="site-header">
+        <a class="brand" href="./" aria-label="Test Tema 6, inicio">
+          <span class="brand-mark" aria-hidden="true">6</span>
+          <span>Dirección Comercial</span>
+        </a>
+        <span class="header-label">Material de repaso</span>
+      </header>
+
+      <section id="welcome" class="welcome panel">
+        <p class="eyebrow">Tema 6 · Gestión del cliente por valor</p>
+        <h1>¿Cuánto sabes de tus clientes?</h1>
+        <p class="intro">
+          Repasa los conceptos clave y practica con preguntas de cálculo sobre
+          churn, LTV/CAC, RFM y clasificación ABC.
+        </p>
+
+        <div class="stats" aria-label="Contenido del test">
+          <div class="stat"><strong>200</strong><span>preguntas</span></div>
+          <div class="stat"><strong>6</strong><span>bloques</span></div>
+          <div class="stat"><strong>4</strong><span>opciones por pregunta</span></div>
+        </div>
+
+        <div class="start-options">
+          <button id="start-full" class="button button-primary" type="button">
+            Empezar test completo <span aria-hidden="true">→</span>
+            <small>Las 200 preguntas</small>
+          </button>
+          <button id="start-practice" class="button button-secondary" type="button">
+            Hacer un simulacro <span aria-hidden="true">↗</span>
+            <small>20 preguntas aleatorias</small>
+          </button>
+        </div>
+        <p class="privacy-note">Tu progreso se mantiene en esta página mientras estudias.</p>
+      </section>
+
+      <section id="quiz" class="quiz panel" aria-labelledby="question-text" hidden>
+        <div class="quiz-topline">
+          <span id="category-label" class="category-pill"></span>
+          <span id="question-count" class="question-count"></span>
+        </div>
+
+        <div class="progress-track" role="progressbar" aria-label="Progreso del test">
+          <div id="progress-bar" class="progress-bar"></div>
+        </div>
+        <p id="answered-count" class="answered-count"></p>
+
+        <fieldset class="question-fieldset">
+          <legend id="question-text" class="question-text"></legend>
+          <div id="options" class="options"></div>
+        </fieldset>
+
+        <div class="quiz-controls">
+          <button id="previous-question" class="button button-tertiary" type="button">
+            ← Anterior
+          </button>
+          <button id="next-question" class="button button-primary" type="button">
+            Siguiente →
+          </button>
+          <button id="finish-quiz" class="button button-finish" type="button" hidden>
+            Terminar test
+          </button>
+        </div>
+
+        <details class="question-map">
+          <summary>Ir a una pregunta</summary>
+          <nav id="question-nav" class="question-nav" aria-label="Navegación por preguntas"></nav>
+          <p class="map-legend"><span class="legend-dot"></span> Respondida</p>
+        </details>
+      </section>
+
+      <section id="results" class="results panel" aria-labelledby="results-title" hidden>
+        <p class="eyebrow">Resultado del test</p>
+        <h1 id="results-title">¡Test completado!</h1>
+        <div class="score-card">
+          <strong id="score-percent"></strong>
+          <span id="score-detail"></span>
+        </div>
+        <p id="result-message" class="result-message"></p>
+        <div class="result-actions">
+          <button id="review-mistakes" class="button button-primary" type="button">
+            Revisar respuestas
+          </button>
+          <button id="restart-quiz" class="button button-secondary" type="button">
+            Volver al inicio
+          </button>
+        </div>
+        <div id="review-list" class="review-list" hidden></div>
+      </section>
+
+      <footer class="site-footer">
+        <span>Repaso de Tema 6</span>
+        <span>Gestión del cliente en base al valor</span>
+      </footer>
+    </main>
+  </body>
+</html>
