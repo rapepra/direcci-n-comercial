@@ -6,7 +6,7 @@
     <meta name="theme-color" content="#142d4e">
     <meta
       name="description"
-      content="Test interactivo de 200 preguntas sobre gestión del cliente por valor, Tema 6."
+      content="Test interactivo con corrección inmediata sobre gestión del cliente por valor, Tema 6."
     >
     <title>Test Tema 6 · Gestión del cliente por valor</title>
     <link rel="stylesheet" href="styles.css">
@@ -26,27 +26,33 @@
         <p class="eyebrow">Tema 6 · Gestión del cliente por valor</p>
         <h1>¿Cuánto sabes de tus clientes?</h1>
         <p class="intro">
-          Repasa los conceptos clave y practica con preguntas de cálculo sobre
-          churn, LTV/CAC, RFM y clasificación ABC.
+          Cada respuesta se corrige al momento: verás si has acertado, por qué y
+          la idea clave del temario que conviene recordar. Incluye teoría y cálculos
+          de churn, CAC, LTV, LTV/CAC, RFM, ABC/ABCD y desinversión.
         </p>
 
         <div class="stats" aria-label="Contenido del test">
-          <div class="stat"><strong>200</strong><span>preguntas</span></div>
-          <div class="stat"><strong>6</strong><span>bloques</span></div>
-          <div class="stat"><strong>4</strong><span>opciones por pregunta</span></div>
+          <div class="stat"><strong id="stat-total">—</strong><span>preguntas</span></div>
+          <div class="stat"><strong id="stat-blocks">—</strong><span>bloques</span></div>
+          <div class="stat"><strong>Al instante</strong><span>corrección y explicación</span></div>
         </div>
 
         <div class="start-options">
           <button id="start-full" class="button button-primary" type="button">
-            Empezar test completo <span aria-hidden="true">→</span>
-            <small>Las 200 preguntas</small>
+            Test completo <span aria-hidden="true">→</span>
+            <small id="start-full-detail">Todas las preguntas, por bloques</small>
           </button>
           <button id="start-practice" class="button button-secondary" type="button">
-            Hacer un simulacro <span aria-hidden="true">↗</span>
-            <small>20 preguntas aleatorias</small>
+            Simulacro <span aria-hidden="true">↗</span>
+            <small>25 preguntas aleatorias de todos los bloques</small>
           </button>
         </div>
-        <p class="privacy-note">Tu progreso se mantiene en esta página mientras estudias.</p>
+
+        <div class="block-picker">
+          <p class="block-picker-title">O practica un bloque concreto:</p>
+          <div id="block-buttons" class="block-buttons"></div>
+        </div>
+        <p class="privacy-note">Atajos: teclas 1–4 para elegir, Intro para comprobar y pasar a la siguiente.</p>
       </section>
 
       <section id="quiz" class="quiz panel" aria-labelledby="question-text" hidden>
@@ -65,22 +71,31 @@
           <div id="options" class="options"></div>
         </fieldset>
 
+        <div id="feedback" class="feedback" aria-live="polite" hidden></div>
+
         <div class="quiz-controls">
           <button id="previous-question" class="button button-tertiary" type="button">
             ← Anterior
           </button>
-          <button id="next-question" class="button button-primary" type="button">
+          <button id="check-answer" class="button button-primary" type="button" disabled>
+            Comprobar
+          </button>
+          <button id="next-question" class="button button-primary" type="button" hidden>
             Siguiente →
           </button>
           <button id="finish-quiz" class="button button-finish" type="button" hidden>
-            Terminar test
+            Ver resultados
           </button>
         </div>
 
         <details class="question-map">
           <summary>Ir a una pregunta</summary>
           <nav id="question-nav" class="question-nav" aria-label="Navegación por preguntas"></nav>
-          <p class="map-legend"><span class="legend-dot"></span> Respondida</p>
+          <p class="map-legend">
+            <span class="legend-dot legend-ok"></span> Acertada
+            <span class="legend-dot legend-ko"></span> Fallada
+          </p>
+          <button id="finish-early" class="link-button" type="button">Terminar ahora y ver resultados</button>
         </details>
       </section>
 
@@ -92,9 +107,13 @@
           <span id="score-detail"></span>
         </div>
         <p id="result-message" class="result-message"></p>
+        <div id="category-breakdown" class="breakdown"></div>
         <div class="result-actions">
-          <button id="review-mistakes" class="button button-primary" type="button">
-            Revisar respuestas
+          <button id="retry-mistakes" class="button button-primary" type="button">
+            Repetir las falladas
+          </button>
+          <button id="review-mistakes" class="button button-secondary" type="button">
+            Revisar fallos
           </button>
           <button id="restart-quiz" class="button button-secondary" type="button">
             Volver al inicio
