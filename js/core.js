@@ -95,3 +95,13 @@ function addConcepts(list) {
     addQuestion(category, text, correct, distractors, explanation, remember);
   }
 }
+
+/** Bloque «Nivel experto»: preguntas difíciles de aplicación. Cada una: [enunciado, correcta, [distractores], explicación, recuerda]. */
+const EXPERT = "Nivel experto";
+function addExpert(summary, list) {
+  REMEMBER[EXPERT] = summary;
+  if (!CATEGORY_ORDER.includes(EXPERT)) CATEGORY_ORDER.push(EXPERT);
+  for (const [text, correct, distractors, explanation, remember] of list) {
+    addQuestion(EXPERT, text, correct, distractors, explanation, remember);
+  }
+}

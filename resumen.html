@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resumen de Dirección Comercial</title>
+<meta name="claude:search" content="Resumen esquemático de la asignatura Dirección Comercial, tema a tema, para estudiar y memorizar, con lecciones clave citadas de los apuntes. Tiene fórmulas destacadas, tablas comparativas, avisos de errores típicos y un modo memorizar que tapa las claves para recitarlas. Diseño en blanco y negro con un campo verde menta; parecido a una chuleta o ficha de repaso.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#000);--ink:light-dark(#0a0a0a,#f2f2f2);--mute:light-dark(#555,#a8a8a8);--line:light-dark(#e4e4e4,#262626);--mint:#b8f5d0;--field:light-dark(#b8f5d0,#000);--fink:light-dark(#0a0a0a,#b8f5d0);--card:light-dark(#f6f6f6,#0f0f0f);--hl:light-dark(#b8f5d0,#1c3a29)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,6vw,56px)}
+h2{font-size:clamp(28px,4vw,42px);margin-bottom:6px}
+h3{font-size:19px;margin:0 0 10px}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.hero{background:var(--field);color:var(--fink);border-bottom:1px solid var(--line)}
+.hero p.lead{font-size:18px;max-width:62ch;margin:14px 0 26px}
+.map{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:2px;background:var(--fink);border:2px solid var(--fink)}
+.map a{background:var(--field);color:var(--fink);text-decoration:none;padding:14px;display:block}
+.map a:hover,.map a:focus-visible{background:var(--bg);color:var(--ink);outline:none}
+.map b{font:700 32px/1 "Space Grotesk",sans-serif;display:block}
+.map span{display:block;font-weight:700;margin:6px 0 4px}
+.map small{font-size:13px;display:block;opacity:.85}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .in{display:flex;gap:6px;align-items:center;padding:8px max(5vw,16px)}
+.scroll{overflow-x:auto;display:flex;gap:4px;flex:1}
+.scroll a{flex:none;color:var(--ink);text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:600;font-size:14px}
+.scroll a:hover{background:var(--card)}
+button{font:600 14px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer;flex:none}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,a:focus-visible{outline:3px solid #2bb673;outline-offset:2px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;margin-top:18px}
+section.t{border-bottom:1px solid var(--line)}
+.thead{display:flex;gap:18px;align-items:baseline;flex-wrap:wrap;margin-bottom:22px}
+.num{font:700 clamp(56px,9vw,96px)/.8 "Space Grotesk",sans-serif;color:var(--ink);-webkit-text-stroke:0}
+.q{color:var(--mute);font-size:17px;margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}
+.c{background:var(--card);border-radius:14px;padding:18px 20px}
+.c.w{grid-column:1/-1}
+ul{margin:0;padding-left:1.1em}li{margin:4px 0}li::marker{color:var(--mute)}
+ol{margin:0;padding-left:1.4em}
+p{margin:6px 0}
+b{font-weight:700}
+.k,.o,.m{display:inline-block;font:700 12px/1 Inter,sans-serif;padding:4px 7px;border-radius:5px;vertical-align:2px;margin-right:4px}
+.k{background:var(--mint);color:#0a0a0a}
+.o{background:var(--ink);color:var(--bg)}
+.m{border:1.5px solid var(--ink)}
+.f{font:600 17px/1.4 "Space Grotesk",sans-serif;background:var(--hl);border-radius:10px;padding:10px 14px;margin:8px 0;overflow-wrap:anywhere}
+.tw{overflow-x:auto;margin:8px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:700;font-size:14px}
+.steps{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0;padding:0;list-style:none;counter-reset:s}
+.steps li{margin:0;background:var(--bg);border:1.5px solid var(--ink);border-radius:999px;padding:6px 12px;font-weight:600;font-size:14px;counter-increment:s}
+.steps li::before{content:counter(s) " · ";color:var(--mute)}
+.steps li.hot{background:var(--mint);color:#0a0a0a;border-color:#0a0a0a}
+.dafo{display:grid;grid-template-columns:auto 1fr 1fr;gap:2px;background:var(--ink);border:2px solid var(--ink);border-radius:10px;overflow:hidden;font-size:15px}
+.dafo div{background:var(--bg);padding:10px}
+.dafo .h{font-weight:700;background:var(--card)}
+.dafo .x{background:var(--hl);font-weight:700}
+.bars div{display:flex;align-items:center;gap:10px;margin:6px 0;font-size:14px}
+.bars i{display:block;height:22px;background:var(--ink);border-radius:4px}
+.bars i.a{background:#2bb673}
+.bars span{flex:none;width:7.5em}
+.top{background:var(--field);color:var(--fink)}
+.top ol{columns:2 340px;column-gap:40px;padding-left:1.6em}
+.top li{break-inside:avoid;margin:0 0 10px}
+footer{font-size:14px;color:var(--mute)}
+footer a{color:inherit}
+.idea{font:500 clamp(18px,2.2vw,22px)/1.4 "Space Grotesk",sans-serif;max-width:60ch;margin:-6px 0 24px;padding-left:16px;border-left:5px solid #2bb673}
+.idea span{display:block;font:700 13px Inter,sans-serif;color:var(--mute);margin-bottom:4px}
+.lessons{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:16px}
+.les{background:var(--card);border-radius:14px;padding:20px 22px;display:flex;flex-direction:column;gap:10px}
+.les h3{font-size:21px}
+.les blockquote{margin:0;padding:12px 14px;background:var(--bg);border-radius:10px;font-style:italic;border-left:4px solid var(--ink)}
+.les cite{display:block;font-style:normal;font-weight:700;font-size:13px;color:var(--mute);margin-top:6px}
+.les p.ap{margin:0;font-size:15px}
+.les p.ap b{background:var(--hl);padding:0 4px;border-radius:3px}
+.concl{counter-reset:c;list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin:0 0 30px}
+.concl li{counter-increment:c;margin:0;padding:16px 18px;border:2px solid var(--ink);border-radius:14px;font-weight:600}
+.concl li::before{content:counter(c);display:block;font:700 34px/1 "Space Grotesk",sans-serif;color:#2bb673;margin-bottom:6px}
+/* modo memorizar */
+body.mem .c b,body.mem .top b,body.mem section .f{background:var(--ink);color:transparent;border-radius:4px;cursor:pointer;transition:background .15s}
+body.mem .f{color:transparent}
+body.mem .c b.r,body.mem .top b.r,body.mem .f.r{background:var(--hl);color:inherit}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band hero">
+<div class="in">
+<h1>Dirección Comercial, todo en una página</h1>
+<p class="lead">Ventas es la única función que genera ingresos. Los siete temas responden a cómo se vende, se planifica, se organiza, se dirige al equipo, se gestiona y se valora al cliente, y qué está cambiando. Lee un tema, activa <b>Modo memorizar</b> y recita lo tapado.</p>
+<div class="map">
+<a href="#t1"><b>1</b><span>¿Qué es vender hoy?</span><small>Única función que ingresa. De transaccional a relacional</small></a>
+<a href="#t2"><b>2</b><span>¿Cómo se planifica?</span><small>Estratégico → marketing → ventas. SMART, DAFO, Ansoff</small></a>
+<a href="#t3"><b>3</b><span>¿Cómo se organiza?</span><small>7 etapas, estructuras y KPI</small></a>
+<a href="#t4"><b>4</b><span>¿Cómo se dirige al equipo?</span><small>Descripción → … → Control. TAM</small></a>
+<a href="#t5"><b>5</b><span>¿Cómo se gestiona la relación?</span><small>CRM, tipos de intercambio, lealtad, CLV</small></a>
+<a href="#t6"><b>6</b><span>¿Cuánto vale cada cliente?</span><small>Churn, CAC, LTV, LTV/CAC ≈ 3, RFM, ABC</small></a>
+<a href="#t7"><b>7</b><span>¿Qué está cambiando?</span><small>Inside sales, challenger, smarketing, IA</small></a>
+<a href="#lecciones"><b>→</b><span>Lecciones clave</span><small>8 conclusiones y citas literales de los apuntes</small></a>
+</div>
+<div class="legend"><span><i class="k">Clave</i> cae casi seguro</span><span><i class="o">Ojo</i> no confundir</span><span><i class="m">Truco</i> para memorizar</span><span><span class="f" style="display:inline;padding:2px 8px">Fórmula</span></span></div>
+</div>
+</header>
+
+<nav><div class="in">
+<div class="scroll"><a href="#lecciones">Lecciones</a><a href="#t1">Tema 1</a><a href="#t2">Tema 2</a><a href="#t3">Tema 3</a><a href="#t4">Tema 4</a><a href="#t5">Tema 5</a><a href="#t6">Tema 6</a><a href="#t7">Tema 7</a><a href="#iva">KPI e IVA</a><a href="#top">Top 15</a></div>
+<button id="mem" aria-pressed="false">Modo memorizar</button>
+</div></nav>
+
+<!-- EXTRACCIÓN DE VALOR -->
+<section class="band t" id="lecciones"><div class="in">
+<div class="thead"><div><h2>Lo que de verdad enseña la asignatura</h2><p class="q">Conclusiones transversales y lecciones con cita literal de los apuntes</p></div></div>
+<ol class="concl">
+<li>Vender es un sistema que se diseña, no un talento que se espera: selección, formación, remuneración, información y cultura.</li>
+<li>Manda el comprador. Se vende el beneficio que encaja con sus razones de compra, no el producto.</li>
+<li>Lo que no se mide en la unidad correcta engaña: minutos eficaces y no visitas, margen y no volumen, LTV y no CAC.</li>
+<li>Todo en dirección comercial es un ciclo que se cierra y se reinicia: el plan, la entrevista, la gestión del equipo.</li>
+<li>Ningún indicador sirve aislado: cada número se manipula solo; combinados cuentan la verdad.</li>
+<li>El cliente es un activo: se invierte en él, se le hace crecer y, si no rinde, se ajusta el servicio en lugar de expulsarlo.</li>
+<li>La ética y la confianza no son adornos: son la condición para que exista relación a largo plazo.</li>
+<li>Las herramientas (CRM, IA) fracasan o triunfan por las personas y la implantación, no por la tecnología.</li>
+</ol>
+<div class="lessons">
+
+<div class="les"><h3>La capacidad de vender es de la empresa, no del vendedor</h3>
+<blockquote>«La capacidad de vender de una empresa no es la suma de la capacidad de sus vendedores: es el resultado de un sistema. Y en ese sistema hay tres variables que multiplican -formación y entrenamiento, remuneración y cultura exigente y ética-: si una falla, todo lo demás se anula.»<cite>Tema 1 · Modelo MCV</cite></blockquote>
+<p class="ap">Aplícalo: ante un mal resultado, revisa primero <b>F&amp;E, RE y CEEE</b> antes de culpar a las personas.</p></div>
+
+<div class="les"><h3>Se vende el beneficio, no el producto</h3>
+<blockquote>«La venta no se construye sobre lo que el producto es (C) ni sobre lo que hace (F), ni siquiera sobre en qué es mejor (V), sino sobre el beneficio que reporta al cliente (B) y solo cuando ese beneficio es relevante para sus razones de compra.»<cite>Tema 1 · El comprador</cite></blockquote>
+<p class="ap">Aplícalo: termina cada argumento con <b>«y eso le permite a usted…»</b>.</p></div>
+
+<div class="les"><h3>La productividad tiene una unidad: el minuto eficaz</h3>
+<blockquote>«Antes de vender hay que cualificar (cuatro requisitos del posible cliente) y hay que convertir visitas en entrevistas. La productividad comercial se mide en minutos de entrevista eficaz, no en kilómetros ni en número de visitas.»<cite>Tema 1 · Momentos de la verdad</cite></blockquote>
+<p class="ap">Aplícalo: mide <b>minutos ante quien decide</b>, no agendas llenas.</p></div>
+
+<div class="les"><h3>La ética es una variable de dirección</h3>
+<blockquote>«El comportamiento ético en ventas no se resuelve con un decálogo colgado en la pared: se resuelve con objetivos alcanzables, sistemas de incentivos bien diseñados, políticas claras y un directivo que dé ejemplo.»<cite>Tema 1 · Ética</cite></blockquote>
+<blockquote>«Sin confianza no hay relación duradera, y sin comportamiento ético no hay confianza.»<cite>Tema 1 · Ética</cite></blockquote></div>
+
+<div class="les"><h3>Ventas paga los errores de toda la empresa</h3>
+<blockquote>«Ventas es la cara visible de todas las decisiones de la empresa: cobra los aciertos y paga los errores de las demás áreas. Por eso la coordinación interfuncional no es un adorno organizativo, sino una condición del resultado comercial.»<cite>Tema 1 · Dirección comercial</cite></blockquote>
+<p class="ap">Aplícalo: un problema de ventas puede venir de <b>producto, logística o precio</b>.</p></div>
+
+<div class="les"><h3>Un plan viejo es peor que ningún plan</h3>
+<blockquote>«La planificación estratégica no es un ejercicio puntual sino un proceso cíclico y continuo. Un plan obsoleto es peor que ningún plan» (Sainz de Vicuña, 2012).<cite>Tema 2 · Planificación</cite></blockquote>
+<blockquote>«Sin este diagnóstico, los objetivos comerciales serán aspiraciones sin base, no metas estratégicas.»<cite>Tema 2 · Fase 1, análisis</cite></blockquote></div>
+
+<div class="les"><h3>Sin dueño ni fecha, no hay plan</h3>
+<blockquote>«Un plan de acción sin responsables y sin plazos es un catálogo de buenas intenciones. Cada acción debe tener un único propietario (no un equipo difuso), una fecha de inicio y fin, y un indicador de resultado. La regla práctica es: si no se puede medir, no se puede gestionar.»<cite>Tema 2 · Plan de acción</cite></blockquote>
+<p class="ap">Aplícalo: cada acción = <b>un nombre, dos fechas, un indicador</b>.</p></div>
+
+<div class="les"><h3>Entender el porqué de la compra</h3>
+<blockquote>«La empresa que comprende profundamente por qué sus clientes compran —y no solo qué compran— es capaz de anticipar la demanda […]. El análisis del consumidor no es un lujo: es la brújula de cualquier estrategia comercial.»<cite>Tema 2 · Comprador</cite></blockquote>
+<blockquote>«Las organizaciones que dominan este ciclo no solo tienen mejores planes: tienen una capacidad de aprendizaje y adaptación que se convierte, en sí misma, en una ventaja competitiva.»<cite>Tema 2 · Fase 7, control</cite></blockquote></div>
+
+<div class="les"><h3>Una entrevista sin compromiso no está cerrada</h3>
+<blockquote>«La entrevista no es «hablar con el cliente»: es una negociación estructurada en etapas encadenadas, basada en preguntas y argumentaciones, cuyo destino es un compromiso explícito. Si al terminar no hay compromiso —una firma, un pedido, una prueba, una nueva cita—, la entrevista no se ha cerrado.»<cite>Tema 3 · Etapas de la venta</cite></blockquote>
+<p class="ap">Aplícalo: entra a cada visita sabiendo <b>qué compromiso mínimo</b> quieres sacar.</p></div>
+
+<div class="les"><h3>Objetivo, presupuesto y supervisión van juntos</h3>
+<blockquote>«Un objetivo sin presupuesto es una expresión de deseo; un presupuesto sin objetivo es un gasto sin criterio; y ambos sin supervisión son inauditables.»<cite>Tema 3 · Dirección del equipo</cite></blockquote>
+<blockquote>«Cuanto mayor sea el tiempo que el vendedor dedica a tareas administrativas, menor es su tiempo de venta efectiva.»<cite>Tema 3 · Funciones del departamento</cite></blockquote></div>
+
+<div class="les"><h3>El vendedor nato es un mito caro</h3>
+<blockquote>«El «vendedor nato» es un mito con consecuencias directivas costosas. […] La evidencia apunta a lo contrario: los rasgos importan, pero el conocimiento y la habilidad —adquiribles mediante formación y experiencia estructurada— importan más.»<cite>Tema 4 · Perfil</cite></blockquote>
+<blockquote>«Un vendedor que realiza cuatrocientas visitas al año sin analizarlas repite cuatrocientas veces la misma entrevista; uno que las analiza acumula cuatrocientas iteraciones de mejora.»<cite>Tema 4 · Responsabilidades</cite></blockquote></div>
+
+<div class="les"><h3>Motivar empieza por informar</h3>
+<blockquote>«El primer nivel de motivación de un equipo comercial no cuesta dinero: consiste en que el vendedor sepa qué se espera de él, cómo va y en qué debe mejorar.»<cite>Tema 4 · Motivación</cite></blockquote>
+<blockquote>«Subir el salario elimina la insatisfacción, pero no crea motivación duradera.»<cite>Tema 4 · Herzberg</cite></blockquote></div>
+
+<div class="les"><h3>Paga según el ciclo y el riesgo</h3>
+<blockquote>«La longitud del ciclo de venta es el factor que más condiciona el sistema retributivo. Ciclo corto y resultado atribuible al vendedor admite comisión; ciclo largo, decisión colegiada y resultado de equipo exigen fijo alto y objetivos intermedios.»<cite>Tema 4 · Remuneración</cite></blockquote>
+<blockquote>«Quien asume riesgo exige mayor margen.»<cite>Tema 4 · Vendedores no propios</cite></blockquote></div>
+
+<div class="les"><h3>Ningún indicador aislado dice la verdad</h3>
+<blockquote>«Cada índice aislado es manipulable: se puede aumentar el número de visitas reduciendo su calidad, elevar el volumen de ventas concediendo descuentos, o captar clientes nuevos de escasa solvencia.»<cite>Tema 4 · Control</cite></blockquote>
+<blockquote>«La cantidad y la calidad de la actividad son indicadores adelantados; las ventas son un indicador retrasado.»<cite>Tema 4 · Control</cite></blockquote>
+<blockquote>«Un TAM decreciente es una señal de alerta aunque las ventas del mes sean elevadas.»<cite>Tema 4 · TAM</cite></blockquote></div>
+
+<div class="les"><h3>Cerrar el círculo o repetir errores</h3>
+<blockquote>«Las seis etapas forman un ciclo cerrado, no una lista de tareas independientes. […] Un departamento de ventas que ejecuta las seis etapas, pero nunca cierra el círculo, repite indefinidamente sus errores de diseño.»<cite>Tema 4 · Etapas de gestión</cite></blockquote></div>
+
+<div class="les"><h3>El cliente leal vende por ti</h3>
+<blockquote>«Los clientes leales con frecuencia se convierten en el mejor personal de ventas no pagado, al referir a otros prospectos y difundir mensajes verbales positivos.»<cite>Tema 5 · Relaciones con el cliente</cite></blockquote>
+<blockquote>«Los clientes leales son como tener dinero en el banco, debido a que sus compras proporcionan un ingreso en el futuro.»<cite>Tema 5 · Lealtad</cite></blockquote>
+<blockquote>«Con la CRM, el vendedor se convierte en un gerente de valor, administrando el beneficio que obtienen los clientes de esos intercambios.»<cite>Tema 5 · Vendedor y CRM</cite></blockquote></div>
+
+<div class="les"><h3>La cartera se gestiona como una inversión</h3>
+<blockquote>«Si la cartera es un activo, el presupuesto comercial es una decisión de inversión y debe evaluarse como tal: comparando el rendimiento esperado de invertir en captar frente al de invertir en desarrollar y retener.»<cite>Tema 6 · Fundamentos</cite></blockquote>
+<blockquote>«Un cliente que abandona en la etapa de acogida no ha llegado a devolver su coste de adquisición, de modo que su pérdida no reduce el beneficio, lo destruye.»<cite>Tema 6 · Ciclo de vida</cite></blockquote></div>
+
+<div class="les"><h3>Lo barato sale caro</h3>
+<blockquote>«El canal más barato no es el mejor canal. […] Decidir la asignación del presupuesto de captación por coste unitario […] conduce sistemáticamente a la elección equivocada.»<cite>Tema 6 · CAC y LTV</cite></blockquote>
+<blockquote>«Un cociente muy alto no es necesariamente una buena noticia. […] El objetivo no es maximizar el cociente, sino situarlo en un tramo sostenible mientras se maximiza el crecimiento del valor absoluto de la cartera.»<cite>Tema 6 · LTV/CAC</cite></blockquote></div>
+
+<div class="les"><h3>Crecer dentro cuesta menos que captar</h3>
+<blockquote>«Aumentar el ticket y la frecuencia actúa sobre clientes que la empresa ya tiene y cuyo coste de adquisición ya ha pagado […]. Esta es la razón económica por la que el desarrollo de la cartera domina habitualmente a la captación en términos de rendimiento por euro invertido.»<cite>Tema 6 · Palancas de valor</cite></blockquote></div>
+
+<div class="les"><h3>El patrón importa más que la suma</h3>
+<blockquote>«La recencia mide si el cliente está vivo, la frecuencia si tiene hábito y el valor monetario cuánto pesa.»<cite>Tema 6 · RFM</cite></blockquote>
+<blockquote>«La suma sirve para priorizar el volumen de esfuerzo; el patrón de las tres cifras determina el tipo de acción.»<cite>Tema 6 · RFM</cite></blockquote>
+<blockquote>«Cuando ambas listas difieren de forma sistemática, el problema no está en los clientes sino en la política de precios y de servicio.»<cite>Tema 6 · ABC / ABCD</cite></blockquote></div>
+
+<div class="les"><h3>Desinvertir no es expulsar</h3>
+<blockquote>«Desinvertir en un cliente no significa expulsarlo, sino ajustar el nivel de servicio y las condiciones a su aportación real. La mayoría de los clientes de margen negativo se convierten en clientes de margen positivo pequeño cuando se les aplica el coste de servicio que corresponde a su tamaño.»<cite>Tema 6 · Desinversión</cite></blockquote></div>
+
+<div class="les"><h3>Tu proceso es tuyo; el cliente informado quiere el porqué</h3>
+<blockquote>«El proceso de ventas tiene elementos comunes a toda actividad comercial, pero en la medida que da respuesta a una actividad concreta de una empresa, con las características de su mercado, en un tiempo concreto, se hace único y, por tanto, intransferible.»<cite>Tema 7 · Proceso de ventas</cite></blockquote>
+<blockquote>«El comercial que insiste en el argumentario clásico de características y beneficios hace perder el tiempo al cliente.»<cite>Tema 7 · Challenger Sale</cite></blockquote>
+<blockquote>«El proceso de generación de leads a través de las RRSS requiere tiempo, paciencia y consistencia.»<cite>Tema 7 · Social selling</cite></blockquote></div>
+
+</div></div></section>
+
+<!-- TEMA 1 -->
+<section class="band t" id="t1"><div class="in">
+<div class="thead"><span class="num">1</span><div><h2>La dirección comercial actual</h2><p class="q">¿Qué es vender hoy?</p></div></div>
+<p class="idea"><span>La idea en una frase</span>Vender no es hablar bien: es un sistema (MCV) que diagnostica al comprador, le traduce el producto en beneficios y se mide en minutos de entrevista eficaz y en margen, no en visitas ni en volumen.</p>
+<div class="grid">
+<div class="c"><h3>La venta</h3><ul>
+<li><i class="k">Clave</i>Ventas es la <b>única función que genera ingresos</b> directamente: la «fábrica de clientes».</li>
+<li><i class="k">Clave</i><i class="m">Truco</i><b>Gullón: Vender = Comunicar + Conectar + Convencer + Cerrar</b> (las 4 C).</li>
+<li><b>Díez de Castro:</b> la venta es «la V», 5.ª variable del mix (4 P + V).</li>
+<li><b>RAE</b>: traspaso de propiedad por un precio (jurídico). <b>AMA</b>: proceso de ayudar y persuadir.</li>
+<li><b>Lasswell:</b> quién dice qué, por qué canal, a quién y con qué efecto.</li>
+</ul></div>
+<div class="c"><h3>Transaccional vs relacional <i class="k">Clave</i></h3>
+<div class="tw"><table><thead><tr><th>Transaccional</th><th>Relacional</th></tr></thead><tbody>
+<tr><td>Producto, cierre, corto plazo</td><td>Cliente, confianza, largo plazo</td></tr>
+<tr><td>Cada venta independiente</td><td>Una venta más de una serie</td></tr>
+<tr><td>El precio es la clave</td><td>Valor y servicio son la clave</td></tr></tbody></table></div>
+<p>15 cambios del entorno en <b>4 fuerzas</b>. Friedman: el vendedor moderno es un asesor que crea valor.</p></div>
+<div class="c"><h3>El vendedor</h3><ul>
+<li>Nuevo vendedor = <b>«gestor del punto de venta»</b>.</li>
+<li><i class="k">Clave</i><b>8 roles de Davis:</b> Estudiante, Médico (diagnostica), Arquitecto (diseña), Entrenador, Psicólogo, Negociador, Maestro, Granjero (cultiva).</li>
+<li>5 rasgos del puesto: autonomía, fuera de la oficina, resultados medibles, contacto exterior, tensión.</li>
+</ul></div>
+<div class="c"><h3>El comprador</h3>
+<p><i class="k">Clave</i>Cliente posible = <b>Necesidad + Capacidad de compra + Capacidad de pago + Poder de decisión</b>.</p>
+<div class="bars">
+<div><span>Emocional</span><i class="a" style="width:57.3%"></i><b>57,3 %</b></div>
+<div><span>De valor</span><i style="width:29.9%"></i><b>29,9 %</b></div>
+<div><span>Apático</span><i style="width:12.8%"></i><b>12,8 %</b></div></div>
+<div class="f">CNC + CP = CdeV</div>
+<p>Conocer Necesidades del Cliente + Conjunto de Prestaciones = Cierre. <i class="o">Ojo</i>«Necesidades de mi Empresa» es la versión errónea.</p>
+<div class="f">CP = Características + Funciones + Ventajas + Beneficios</div>
+<p>Buying Facilitation (Sharon Drew Morgen) · Miller y Heiman (grandes cuentas) · Wage (motivos).</p></div>
+<div class="c"><h3>Modelo MCV</h3>
+<div class="f">MCV = ([(NCV + VS) × F&amp;E × RE] + P&amp;O + SIC + TIC + CHV) × CEEE</div>
+<p>Con VS = S × F&amp;E. Los <b>multiplicadores son F&amp;E, RE y CEEE</b>: si uno vale 0, todo vale 0.</p>
+<h3 style="margin-top:14px">Tipos de venta</h3><ul>
+<li><b>Push</b> empuja por el canal; <b>pull</b> hace que el cliente lo pida.</li>
+<li><b>Preventa</b>: pedido y entrega después. <b>Autoventa</b>: vende y entrega en el acto.</li></ul></div>
+<div class="c"><h3>Control y momentos de la verdad</h3>
+<div class="f">D = P − R</div>
+<p><i class="o">Ojo</i>D negativa = se vendió <b>más</b> de lo previsto.</p>
+<p>Ejemplo: P = 1,2 M€ al 22 % → 264.000 €; R = 1,26 M€ al 15 % → 189.000 €. <b>Se vende más y se gana menos: mira el margen.</b></p>
+<div class="f">Momentos de la verdad = minutos eficaces × clientes</div>
+<p>6 × 10 = 60 min = <b>12,5 %</b> de 480 min. <i class="o">Ojo</i>Visita ≠ entrevista.</p>
+<p><b>Ética (Weitz, Castleberry y Tanner):</b> objetivos en conflicto, 7 factores del código personal; racionalizaciones = excusas.</p></div>
+</div></div></section>
+
+<!-- TEMA 2 -->
+<section class="band t" id="t2"><div class="in">
+<div class="thead"><span class="num">2</span><div><h2>Planificación comercial</h2><p class="q">¿Cómo se planifica?</p></div></div>
+<p class="idea"><span>La idea en una frase</span>Planificar es un ciclo: diagnóstico (PESTEL, DAFO) → objetivos SMART → estrategia (Porter, Ansoff) → plan de ventas con responsables y plazos → control (±10 %) → vuelta a empezar.</p>
+<div class="grid">
+<div class="c"><h3>Jerarquía y objetivos</h3>
+<ol class="steps"><li>Plan estratégico</li><li>Plan de marketing</li><li class="hot">Plan de ventas (≤ 1 año)</li></ol>
+<p><i class="k">Clave</i><i class="m">Truco</i><b>SMART</b>: eSpecífico, Medible, Alcanzable, Relevante, Time (plazo).</p>
+<p><i class="o">Ojo</i><b>Objetivo = lo que QUIERO</b>; <b>previsión = lo que ESPERO</b>. Pueden convivir una previsión pesimista y un objetivo ambicioso.</p></div>
+<div class="c"><h3>Análisis</h3>
+<p><b>PESTEL</b>: Político, Económico, Social, Tecnológico, Ecológico, Legal.</p>
+<p><i class="k">Clave</i>DAFO: <b>D y F internas</b>, <b>A y O externas</b>. <i class="o">Ojo</i><b>DAFOI: la I = Impactos</b> esperados, para priorizar.</p>
+<div class="dafo"><div class="h"></div><div class="h">Oportunidades</div><div class="h">Amenazas</div>
+<div class="h">Fortalezas</div><div class="x">FO · Ofensiva</div><div class="x">FA · Defensiva</div>
+<div class="h">Debilidades</div><div class="x">DO · Reorientación</div><div class="x">DA · Supervivencia</div></div></div>
+<div class="c"><h3>Demanda y comprador</h3><ul>
+<li>Potencial (máximo) · cuota (de la empresa) · <b>primaria</b> (categoría) · <b>secundaria</b> (marca) · <b>derivada</b> (neumáticos ← coches).</li>
+<li>Compra en 5 etapas: necesidad → información → alternativas → compra → poscompra.</li>
+<li>Factores: <b>culturales, sociales, personales y psicológicos</b>.</li></ul>
+<h3 style="margin-top:14px">Segmentación</h3>
+<p><i class="k">Clave</i>Segmento válido: <b>Mensurable, Sustancial, Accesible, Diferenciable, Accionable</b>.</p>
+<p>Cobertura: <b>masivo</b> (Ford T) · <b>diferenciado</b> (Inditex) · <b>concentrado</b> (Rolls-Royce) · <b>uno a uno</b> (Amazon).</p>
+<p>Buyer persona = perfil semificticio detallado; target = grupo con datos generales.</p></div>
+<div class="c"><h3>Plan de ventas y estrategias</h3>
+<p><b>7 elementos</b>, <b>11 pasos</b>. Previsión con <b>3 escenarios</b> (pesimista, realista, optimista). Desviación de más de <b>±10 %</b> → revisar.</p>
+<p><i class="k">Clave</i>Porter: <b>costes</b> (Mercadona), <b>diferenciación</b> (Apple), <b>enfoque</b> (Porsche).</p>
+<div class="tw"><table><thead><tr><th>Ansoff</th><th>Mercado actual</th><th>Mercado nuevo</th></tr></thead><tbody>
+<tr><th>Producto actual</th><td>Penetración (menos riesgo)</td><td>Desarrollo de mercado</td></tr>
+<tr><th>Producto nuevo</th><td>Desarrollo de producto</td><td><b>Diversificación (más riesgo)</b></td></tr></tbody></table></div></div>
+<div class="c w"><h3>4F y tecnología</h3>
+<p><i class="m">Truco</i><b>4F</b>: Flujo, Funcionalidad, Feedback, Fidelización. Sistemas: <b>CRM</b> (clientes) · <b>ERP</b> (gestión integral) · <b>DSS</b> (apoyo a la decisión) · <b>EIS</b> (cuadros de mando de la dirección) · <b>MRS</b> (investigación de mercados). Caso Zara: el dato de tienda decide qué se produce.</p></div>
+</div></div></section>
+
+<!-- TEMA 3 -->
+<section class="band t" id="t3"><div class="in">
+<div class="thead"><span class="num">3</span><div><h2>Organización de las ventas</h2><p class="q">¿Cómo se organiza el departamento?</p></div></div>
+<p class="idea"><span>La idea en una frase</span>La organización convierte el plan en entrevistas que acaban en compromiso: etapas de la venta, un departamento con 4 funciones, un director que une objetivos, presupuesto y supervisión, y una estructura elegida según dónde está el conocimiento crítico.</p>
+<div class="grid">
+<div class="c w"><h3>Las 7 etapas de la venta <i class="k">Clave</i></h3>
+<ol class="steps"><li>Preparación</li><li>Verificación</li><li>Acercamiento</li><li>Presentación</li><li>Argumentación</li><li class="hot">Cierre (la más importante)</li><li>Análisis</li></ol>
+<p>Críticas en <b>B2C: argumentación, cierre y análisis</b> · en <b>B2B: preparación, verificación y acercamiento</b>. Moncrief y Marshall (2005): evolución hacia la relación.</p></div>
+<div class="c"><h3>Entrevista, manual y SPIN</h3><ul>
+<li>La entrevista es el «momento de la verdad».</li>
+<li><i class="k">Clave</i>Conocimientos <b>generales</b> (producto, competencia, mercado, entorno) → formación y manual. <b>Específicos</b> (historial, acuerdos, pagos, objetivo de visita) → visita a visita, en el <b>CRM</b>.</li>
+<li>Manual: 9 contenidos, <b>5 funciones</b>; para Mintzberg, <b>normalización</b>. <i class="o">Ojo</i>Manual ≠ argumentario.</li>
+<li>Escucha (Drollinger): captar → procesar → responder.</li>
+<li><i class="m">Truco</i><b>SPIN (Rackham): Situación → Problema → Implicación → Necesidad de solución</b>.</li>
+<li>Churchill, Ford, Hartley y Walker (1985): determinantes del rendimiento.</li></ul></div>
+<div class="c"><h3>Departamento y dirección</h3>
+<p><i class="k">Clave</i>4 funciones: <b>captación, fidelización, análisis de mercado, gestión administrativa</b>. CRM para Payne y Frow (2005): una <b>estrategia</b> con 5 procesos.</p>
+<ol class="steps"><li>Objetivos</li><li>Presupuesto</li><li>Supervisión</li><li>Corrección</li></ol>
+<p>Objetivo sin presupuesto = deseo; presupuesto sin objetivo = gasto sin criterio.</p>
+<p><i class="k">Clave</i><b>Anderson y Oliver (1987):</b> control por <b>resultados</b> (cifras, variable, corto plazo) vs por <b>comportamiento</b> (actividades, fijo, largo plazo; mejor en B2B de ciclo largo).</p></div>
+<div class="c w"><h3>Estructuras de la fuerza de ventas</h3>
+<div class="tw"><table class="stack"><thead><tr><th>Estructura</th><th>Cuándo</th><th>Nota</th></tr></thead><tbody>
+<tr><td><b>Zonas</b></td><td>El conocimiento crítico está en el territorio</td><td>Abarata desplazamientos</td></tr>
+<tr><td><b>Clientes</b></td><td>El conocimiento crítico está en el cliente</td><td>Grandes cuentas. <i class="o">Ojo</i>≠ segmentación</td></tr>
+<tr><td><b>Productos</b></td><td>Con <b>POCOS</b> productos o líneas</td><td><i class="o">Ojo</i>Decir «muchos» es el error típico</td></tr>
+<tr><td><b>Mixta</b></td><td>Empresa grande y multiproducto</td><td>Más coordinación; riesgo de duplicar contactos</td></tr></tbody></table></div>
+<p>Zoltners, Sinha y Lorimer (2004): 4 decisiones (tamaño, especialización, territorios, despliegue); se elige según dónde está el conocimiento crítico.</p></div>
+<div class="c w"><h3>Los 12 KPI imprescindibles <i class="k">Clave</i></h3>
+<div class="grid" style="gap:8px">
+<div class="f">Ventas / vendedor = ventas ÷ n.º vendedores</div>
+<div class="f">Cobertura = atendidos ÷ potenciales × 100</div>
+<div class="f">Conversión = nuevos ÷ potenciales × 100</div>
+<div class="f">CAC = costes de captación ÷ nuevos</div>
+<div class="f">Churn = perdidos ÷ iniciales</div>
+<div class="f">Tiempo efectivo = horas vendiendo ÷ totales</div>
+<div class="f">Coste comercial ÷ ventas × 100 (sano &lt; 10–15 %)</div>
+<div class="f">Cumplimiento = real ÷ objetivo × 100</div>
+<div class="f">Share of wallet = nos compra ÷ compra total en la categoría</div>
+<div class="f">Desv. presupuestaria = (real − presupuesto) ÷ presupuesto</div></div>
+<p>Además: margen por vendedor, clientes por vendedor, ventas por zona, rentabilidad por territorio, retención = retenidos ÷ iniciales.</p></div>
+</div></div></section>
+
+<!-- TEMA 4 -->
+<section class="band t" id="t4"><div class="in">
+<div class="thead"><span class="num">4</span><div><h2>Gestión del equipo de ventas</h2><p class="q">¿Cómo se dirige al equipo?</p></div></div>
+<p class="idea"><span>La idea en una frase</span>Al equipo se le gestiona como un ciclo cerrado de 6 etapas. Se forma porque el vendedor nato es un mito, se motiva con información antes que con dinero, se paga según el ciclo de venta y se controla con indicadores combinados.</p>
+<div class="grid">
+<div class="c w"><h3>Las 6 etapas de gestión <i class="k">Clave</i></h3>
+<ol class="steps"><li>Descripción</li><li>Selección</li><li>Formación</li><li>Motivación</li><li>Remuneración</li><li>Control</li></ol>
+<p><i class="o">Ojo</i>Error frecuente: <b>empezar por la remuneración</b>. <i class="o">Ojo</i><b>Reclutar</b> (generar candidatos) ≠ <b>seleccionar</b> (elegir). Realistic job preview reduce la rotación. La <b>entrevista estructurada</b> es la que mejor predice.</p></div>
+<div class="c"><h3>Rol y perfil</h3><ul>
+<li>SOCO (Saxe y Weitz, 1982): orientación a la venta vs al cliente.</li>
+<li><i class="k">Clave</i>4 «socios»: <b>empresa, clientes, jefes y familia</b> → conflicto de rol → estrés, burnout.</li>
+<li>Perfil en 4 bloques: <b>físicos, carácter, inteligencia, personalidad</b>.</li>
+<li><i class="k">Clave</i>Mito del vendedor nato: predice la <b>responsabilidad</b> (Barrick y Mount); <b>los ambivertidos venden más</b> (Grant 2013); <b>venta adaptativa</b> (Weitz, Sujan y Sujan).</li></ul></div>
+<div class="c"><h3>Tipos de vendedor</h3><ul>
+<li>McMurray (1961): misionero, distribución, tomador de pedidos, técnico, creador de demanda.</li>
+<li>Newton (1973): misionero, servicio comercial, técnico, nuevo negocio. Lidstone (1982): 9 tipos.</li>
+<li><i class="k">Clave</i><b>Moncrief (1986)</b>: 121 actividades, 800 empresas, 5 tipos, <b>más respaldo empírico</b>: misionero, servicio comercial, vendedor comercial, tomador de pedidos, a instituciones.</li>
+<li><i class="o">Ojo</i>«Servicio comercial»: en Moncrief abre cuentas; en Newton vende a actuales.</li>
+<li>Madurez: junior → tradicional → <b>profesional competitivo</b> → élite.</li></ul></div>
+<div class="c w"><h3>Vendedores no propios <i class="k">Clave</i></h3>
+<div class="tw"><table class="stack"><thead><tr><th>Figura</th><th>Norma</th><th>Relación</th><th>¿Propiedad o riesgo?</th></tr></thead><tbody>
+<tr><td><b>Agente</b></td><td><b>Ley 12/1992</b></td><td>Empresario independiente (mercantil)</td><td>No, comisión</td></tr>
+<tr><td><b>Representante</b></td><td><b>RD 1438/1985</b></td><td><b>Laboral especial</b></td><td>No, comisión</td></tr>
+<tr><td><b>Comisionista</b></td><td><b>C. de Comercio, art. 244</b></td><td>Mandato para una operación</td><td><b>Sí</b>, asume riesgo</td></tr></tbody></table></div>
+<p><i class="m">Truco</i>Quien asume riesgo exige más margen. Responsabilidades del vendedor: entorno, entrevista y territorio. <i class="k">Clave</i>Centro de compras (Webster y Wind): <b>usuario, influenciador, decisor, comprador y filtro</b>.</p></div>
+<div class="c"><h3>Formación y motivación</h3><ul>
+<li><i class="k">Clave</i><b>Kirkpatrick: Reacción → Aprendizaje → Comportamiento → Resultados</b>. Casi todos se quedan en el 1.</li>
+<li><i class="k">Clave</i>Herzberg: <b>higiene</b> (salario, seguridad) solo evita insatisfacción; <b>motivan</b> logro, reconocimiento, responsabilidad.</li></ul>
+<div class="f">Motivación (Vroom) = Expectativa × Instrumentalidad × Valencia</div>
+<p>Locke y Latham: objetivos específicos y desafiantes <b>con feedback</b>. La desmotivación nace de la <b>falta de información</b>. Coaching: medir, escuchar, negociar, detectar, organizar, reconocer.</p></div>
+<div class="c"><h3>Remuneración y TAM</h3>
+<p>Fijo (seguridad, largo plazo) · comisión (volumen) · mixto (habitual). <i class="o">Ojo</i><b>Comisión paga volumen ≠ incentivo paga objetivos</b>. La comisión sobre margen evita vender a cualquier precio.</p>
+<div class="f">TAM nuevo = TAM anterior + mes actual − mismo mes del año pasado</div>
+<div class="f">TMM = TAM ÷ 12</div>
+<p>El TAM elimina la estacionalidad; <b>el de diciembre = total del año</b>. Ejemplo: 17.479 − 2.325 + 2.563 = <b>17.717</b> (TMM 1.476,42).</p></div>
+</div></div></section>
+
+<!-- TEMA 5 -->
+<section class="band t" id="t5"><div class="in">
+<div class="thead"><span class="num">5</span><div><h2>Gestión de clientes y CRM</h2><p class="q">¿Cómo se gestiona la relación?</p></div></div>
+<p class="idea"><span>La idea en una frase</span>El tipo de relación (transaccional, relacional o sociedad estratégica) decide cómo se gobierna. La CRM busca lealtad (participación + compromiso) para maximizar el CLV, y fracasa por la implementación, no por el software.</p>
+<div class="grid">
+<div class="c"><h3>Qué es la CRM</h3>
+<p><i class="k">Clave</i>Integración de <b>información, tecnología y recursos humanos</b> para dar y obtener el máximo valor del cliente. Pionero: Reader’s Digest, 1969.</p>
+<ol class="steps"><li>Masas · Ford</li><li>Diferenciado · Coca-Cola</li><li>Nicho · AFLAC</li><li class="hot">Uno a uno · Tesco</li></ol>
+<p>Producción (1900–40) → marketing (1960–90, General Electric) → relacional (desde 1991).</p></div>
+<div class="c"><h3>Lealtad y CLV</h3>
+<p><i class="k">Clave</i><b>Lealtad = participación + compromiso</b>. Participación: % de su gasto con nosotros (conducta). Compromiso: emocional, crea costes de cambio.</p>
+<div class="f">CLV = Σ (Rt − Ct)</div>
+<p>La suma de todos los CLV = <b>capital cliente</b>. Riesgos de la relación: dependencia, pérdida de flexibilidad, complacencia.</p></div>
+<div class="c w"><h3>Tipos de intercambio <i class="k">Clave</i></h3>
+<div class="tw"><table class="stack"><thead><tr><th></th><th>Transaccional</th><th>Relacional</th><th>Sociedad estratégica</th></tr></thead><tbody>
+<tr><td>Entorno</td><td>Competitivo</td><td>Cooperación</td><td>Colaboración</td></tr>
+<tr><td>Contacto</td><td>Visitas periódicas</td><td>Casi diario</td><td>Intensivo, vendedor dedicado</td></tr>
+<tr><td>Confianza</td><td>Moderada</td><td>Alta</td><td>Completa</td></tr>
+<tr><td><b>Gobierno</b></td><td><b>Fuerzas del mercado</b></td><td><b>Contrato</b></td><td><b>Gobierno relacional</b></td></tr></tbody></table></div>
+<p>Sociedad estratégica: relación simbiótica (KFC–Pizza Hut, Bridgestone), puede acabar en integración vertical. El oportunismo se reduce con contratos y confianza.</p></div>
+<div class="c"><h3>Vendedor y tecnología</h3><ul>
+<li>El vendedor es un <b>«gerente de valor»</b>. 4 metas: recolectar datos, identificar los necesarios, orientar el CRM, gestionar la relación.</li>
+<li>HP (Mark Hurd): solo algo más del <b>30 %</b> del tiempo con clientes.</li>
+<li>Cartera de clientes (venta cruzada) vs portafolio de productos.</li>
+<li><i class="k">Clave</i>CRM <b>analítico</b> (detecta mercados y venta cruzada) vs <b>operativo</b> (eficiencia interna).</li>
+<li>AFV: gastos, presentaciones, visitas, territorio, propuestas, pedidos. Almacén → minería → inteligencia.</li></ul></div>
+<div class="c"><h3>Por qué fracasa la CRM</h3>
+<p>Falla por la <b>implementación</b>. 7 factores:</p>
+<ol class="steps"><li>Apoyo de la dirección</li><li>Aceptación del equipo</li><li>Ajuste a la empresa</li><li>Confianza</li><li>Formación</li><li>Proceso definido</li><li class="hot">Expectativas realistas</li></ol></div>
+</div></div></section>
+
+<!-- TEMA 6 -->
+<section class="band t" id="t6"><div class="in">
+<div class="thead"><span class="num">6</span><div><h2>Gestión del cliente por valor</h2><p class="q">¿Cuánto vale cada cliente?</p></div></div>
+<p class="idea"><span>La idea en una frase</span>Si la cartera es un activo, cada euro comercial es una inversión: churn, CAC y LTV dicen dónde invertir, RFM y ABC dicen a quién y cómo, y desinvertir significa ajustar el servicio, no echar al cliente.</p>
+<div class="grid">
+<div class="c"><h3>La cartera es un activo</h3>
+<p><i class="k">Clave</i>La <b>cartera de clientes es un ACTIVO</b> y el presupuesto comercial, una inversión.</p>
+<ol class="steps"><li>Potencial (−)</li><li>Captación (−)</li><li>Acogida (−)</li><li>Desarrollo</li><li class="hot">Madurez (máxima)</li></ol>
+<p>La acogida da el mejor rendimiento por euro invertido.</p>
+<h3 style="margin-top:14px">Ratio LTV/CAC <i class="k">Clave</i></h3>
+<div class="bars">
+<div><span>&lt; 1</span><i style="width:15%"></i>Destruye valor</div>
+<div><span>1 – 3</span><i style="width:40%"></i>Margen insuficiente</div>
+<div><span>≈ 3</span><i class="a" style="width:60%"></i><b>Umbral</b></div>
+<div><span>&gt; 5</span><i style="width:90%"></i>Posible infrainversión</div></div></div>
+<div class="c"><h3>Fórmulas <i class="k">Clave</i></h3>
+<div class="f">Churn = bajas ÷ clientes al INICIO</div>
+<div class="f">Retención = 1 − churn · Vida media = 1 ÷ churn</div>
+<div class="f">CAC = (marketing + ventas de captación) ÷ nuevos</div>
+<div class="f">LTV = (ARPU × margen) ÷ churn</div>
+<div class="f">LTV descontado = M × r ÷ (1 + d − r)</div>
+<div class="f">Payback = CAC ÷ margen por periodo</div>
+<p><i class="o">Ojo</i>LTV siempre sobre <b>margen</b>, nunca ingresos. El CAC <b>no incluye</b> fidelización ni posventa. LTV neto = LTV − CAC.</p></div>
+<div class="c"><h3>RFM</h3>
+<p><b>R</b> = días desde la última compra (<b>menos es mejor</b>) · <b>F</b> = n.º de compras · <b>M</b> = importe. Quintiles de 5 a 1, suma de 3 a 15.</p>
+<p><i class="o">Ojo</i>La suma ordena el esfuerzo, pero <b>el patrón decide la acción</b>.</p></div>
+<div class="c"><h3>ABC / ABCD</h3>
+<div class="bars">
+<div><span>A · 20 % clientes</span><i class="a" style="width:80%"></i><b>80 %</b></div>
+<div><span>B · 30 %</span><i style="width:15%"></i>15 %</div>
+<div><span>C · 50 %</span><i style="width:5%"></i>5 %</div></div>
+<p>Cortes en el <b>80 %</b> y <b>95 %</b> acumulado. ABCD por margen: <b>D = margen negativo</b>.</p></div>
+<div class="c w"><h3>Desinversión en 5 pasos <i class="k">Clave</i></h3>
+<ol class="steps"><li>No rentabilidad real</li><li>Persistente</li><li>Agotar correcciones</li><li>Valor indirecto</li><li class="hot">Solo entonces desvincular</li></ol>
+<p><i class="m">Truco</i>Desinvertir es ajustar el servicio, no expulsar al cliente.</p></div>
+</div></div></section>
+
+<!-- TEMA 7 -->
+<section class="band t" id="t7"><div class="in">
+<div class="thead"><span class="num">7</span><div><h2>Nuevas tendencias en ventas</h2><p class="q">¿Qué está cambiando?</p></div></div>
+<p class="idea"><span>La idea en una frase</span>El cliente llega informado y digital: el vendedor pasa a ser asesor o challenger, el proceso se especializa (leads, inside sales, smarketing), aparecen nuevos modelos de negocio y los datos y la IA apoyan la decisión.</p>
+<div class="grid">
+<div class="c"><h3>Revoluciones industriales <i class="k">Clave</i></h3>
+<ol class="steps"><li>1760–1840 · venta local</li><li>1840–1914 · <b>tiendas, agentes</b></li><li>1914–1980 · catálogo, teléfono</li><li class="hot">1980– · digital e IA</li></ol>
+<p>Sin proceso, la venta es ensayo y error; cada proceso es <b>intransferible</b>. Herramientas: CRM, leads, analítica, comunicación (shopstreaming, copywriting), encuestas, automatización.</p></div>
+<div class="c"><h3>Formas de vender</h3><ul>
+<li><b>Inside sales</b>: venta remota desde la empresa.</li>
+<li><i class="k">Clave</i><b>Consultiva</b>: el comercial es un asesor (B2B).</li>
+<li><i class="k">Clave</i><b>Challenger</b>: importa el <b>«por qué»</b>; desafía las ideas del cliente.</li>
+<li>Lead = interesado que dio sus datos. El generador de leads <b>no vende</b>.</li>
+<li><i class="o">Ojo</i><b>Cross-sell = complementario</b> (funda) ≠ <b>up-sell = versión superior</b> (más memoria).</li></ul></div>
+<div class="c"><h3>Smarketing, CX y social selling</h3><ul>
+<li><b>Smarketing</b> = sales + marketing alineados.</li>
+<li>CX: conocer y personalizar, anticiparse, formar, <b>simplificar procesos</b>, consistencia, Voz del Cliente.</li>
+<li>Social selling: <b>branding → leads → ofertas</b>, con paciencia y constancia.</li></ul></div>
+<div class="c"><h3>Modelos de negocio <i class="k">Clave</i></h3><ul>
+<li><b>Dropshipping</b>: vender sin stock.</li><li><b>Freemium</b>: gratis + versiones de pago.</li>
+<li><b>Long tail</b>: poco de muchos artículos raros.</li><li><b>Suscripción</b>, <b>infoproductos</b>, financiación.</li>
+<li><b>Servitización</b>: servicios ligados al producto (pago por uso).</li></ul></div>
+<div class="c"><h3>Roles y competencias</h3>
+<div class="f">Competencias = conocimientos + habilidades + actitudes</div>
+<p><i class="o">Ojo</i>Las <b>habilidades son más concretas</b>. Clave: adaptabilidad, escucha, empatía, <b>resiliencia</b>, negociación. Nuevos roles: generador de leads, concertador, challenger, gerente de CX…</p></div>
+<div class="c"><h3>Inteligencia comercial e IA</h3>
+<p>Datos → información útil. <b>BI</b> más amplio, <b>BA</b> predictivo. Machine learning: aprende de los datos.</p>
+<p><i class="k">Clave</i>Chatbots <b>de reglas</b> (preguntas frecuentes) vs <b>de IA</b> (conversaciones complejas).</p></div>
+</div></div></section>
+
+<!-- IVA -->
+<section class="band t" id="iva"><div class="in">
+<div class="thead"><h2>Chuleta de KPI con IVA</h2><p class="q">De los ejercicios resueltos</p></div>
+<div class="grid">
+<div class="c"><h3>IVA</h3>
+<div class="f">Con IVA = sin IVA × (1 + tipo)</div>
+<div class="f">Sin IVA = con IVA ÷ (1 + tipo)</div>
+<p>Tipos: <b>21 %</b> general · <b>10 %</b> reducido · <b>4 %</b> superreducido.</p>
+<p><i class="o">Ojo</i><b>Todos los KPI se calculan SIN IVA</b>.</p></div>
+<div class="c"><h3>Resultados</h3>
+<div class="f">Crecimiento = (actual − anterior) ÷ anterior</div>
+<div class="f">Margen % = (ventas − costes directos) ÷ ventas</div>
+<div class="f">ROS = beneficio ÷ ventas</div>
+<p>Ratio de actividad = realizada ÷ prevista. Ciclo de venta = días ÷ n.º ventas.</p></div>
+<div class="c"><h3>Pipeline</h3>
+<div class="f">Win rate = ganadas ÷ (ganadas + perdidas)</div>
+<div class="f">Forecast accuracy = 1 − |real − previsión| ÷ real</div>
+<p>Pipeline ÷ objetivo, adecuado si &gt; <b>3x</b>. Accuracy buena ≥ <b>80 %</b>. <i class="o">Ojo</i>Win rate ≠ conversión.</p></div>
+</div></div></section>
+
+<!-- TOP 15 -->
+<section class="band top" id="top"><div class="in">
+<h2>Top 15 «no confundir»</h2><p class="q" style="color:inherit;opacity:.8;margin-bottom:18px">Repásalo la noche antes.</p>
+<ol>
+<li><b>D = P − R</b>: D negativa → se vendió más.</li>
+<li><b>CNC + CP</b>, no «necesidades de mi empresa».</li>
+<li><b>Objetivo</b> (quiero) ≠ <b>previsión</b> (espero).</li>
+<li>DAFO: <b>D y F internas</b>, A y O externas. <b>I = Impactos</b>.</li>
+<li><b>FO ofensiva · FA defensiva · DO reorientación · DA supervivencia</b>.</li>
+<li>Estructura por productos: con <b>pocos</b> productos.</li>
+<li><b>Manual ≠ argumentario</b>.</li>
+<li>Críticas: <b>B2C argumentación, cierre, análisis</b> · <b>B2B preparación, verificación, acercamiento</b>.</li>
+<li><b>Agente</b> mercantil ≠ <b>representante</b> laboral. El <b>comisionista</b> asume riesgo.</li>
+<li><b>Reclutar ≠ seleccionar</b> · <b>comisión ≠ incentivo</b>.</li>
+<li>Herzberg: <b>el salario es higiene</b>.</li>
+<li><b>TAM = 12 meses móviles</b>; diciembre = año. TMM = TAM ÷ 12.</li>
+<li>Gobierno: <b>mercado · contrato · gobierno relacional</b>.</li>
+<li>Churn sobre el <b>inicio</b>, LTV sobre <b>margen</b>, CAC sin fidelización, <b>LTV/CAC ≈ 3</b>.</li>
+<li><b>Cross-sell complementario ≠ up-sell superior</b>. KPI <b>sin IVA</b>.</li>
+</ol></div></section>
+
+<footer class="band"><div class="in">Resumen basado en los apuntes de los temas 1 a 7. Practica con los <a href="./">tests por tema</a>.</div></footer>
+
+<script>
+{
+const btn=document.getElementById('mem');
+const set=on=>{document.body.classList.toggle('mem',on);btn.setAttribute('aria-pressed',on);document.querySelectorAll('.r').forEach(e=>e.classList.remove('r'));try{localStorage.setItem('dc-mem',on?'1':'')}catch(e){}};
+btn.addEventListener('click',()=>set(!document.body.classList.contains('mem')));
+document.addEventListener('click',e=>{if(!document.body.classList.contains('mem'))return;const t=e.target.closest('.c b,.top b,section .f');if(t)t.classList.toggle('r')});
+try{if(localStorage.getItem('dc-mem'))set(true)}catch(e){}
+}
+</script>
+</body>
+</html>
