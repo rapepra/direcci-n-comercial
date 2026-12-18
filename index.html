@@ -1,130 +1,79 @@
 <!doctype html>
 <html lang="es">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#142d4e">
-    <meta
-      name="description"
-      content="Test interactivo con corrección inmediata sobre gestión del cliente por valor, Tema 6."
-    >
-    <title>Test Tema 6 · Gestión del cliente por valor</title>
-    <link rel="stylesheet" href="styles.css">
-    <script src="app.js" defer></script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Tests interactivos con corrección inmediata de los siete temas de Dirección Comercial." />
+    <title>Dirección Comercial · Tests por tema</title>
+    <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <main class="app-shell">
       <header class="site-header">
-        <a class="brand" href="./" aria-label="Test Tema 6, inicio">
-          <span class="brand-mark" aria-hidden="true">6</span>
+        <a class="brand" href="./" aria-label="Portada">
+          <span class="brand-mark" aria-hidden="true">DC</span>
           <span>Dirección Comercial</span>
         </a>
         <span class="header-label">Material de repaso</span>
       </header>
 
-      <section id="welcome" class="welcome panel">
-        <p class="eyebrow">Tema 6 · Gestión del cliente por valor</p>
-        <h1>¿Cuánto sabes de tus clientes?</h1>
+      <section class="welcome panel">
+        <p class="eyebrow">Tests por tema</p>
+        <h1>Elige un tema y ponte a prueba</h1>
         <p class="intro">
-          Cada respuesta se corrige al momento: verás si has acertado, por qué y
-          la idea clave del temario que conviene recordar. Incluye teoría y cálculos
-          de churn, CAC, LTV, LTV/CAC, RFM, ABC/ABCD y desinversión.
+          Cada respuesta se corrige al momento: verás si has acertado, el porqué y un
+          «📌 Recuerda» con la idea clave del temario. Al final tienes el desglose por
+          bloques y puedes repetir solo las falladas.
         </p>
 
-        <div class="stats" aria-label="Contenido del test">
-          <div class="stat"><strong id="stat-total">—</strong><span>preguntas</span></div>
-          <div class="stat"><strong id="stat-blocks">—</strong><span>bloques</span></div>
-          <div class="stat"><strong>Al instante</strong><span>corrección y explicación</span></div>
-        </div>
-
-        <div class="start-options">
-          <button id="start-full" class="button button-primary" type="button">
-            Test completo <span aria-hidden="true">→</span>
-            <small id="start-full-detail">Todas las preguntas, por bloques</small>
-          </button>
-          <button id="start-practice" class="button button-secondary" type="button">
-            Simulacro <span aria-hidden="true">↗</span>
-            <small>25 preguntas aleatorias de todos los bloques</small>
-          </button>
-        </div>
-
-        <div class="block-picker">
-          <p class="block-picker-title">O practica un bloque concreto:</p>
-          <div id="block-buttons" class="block-buttons"></div>
-        </div>
-        <p class="privacy-note">Atajos: teclas 1–4 para elegir, Intro para comprobar y pasar a la siguiente.</p>
-      </section>
-
-      <section id="quiz" class="quiz panel" aria-labelledby="question-text" hidden>
-        <div class="quiz-topline">
-          <span id="category-label" class="category-pill"></span>
-          <span id="question-count" class="question-count"></span>
-        </div>
-
-        <div class="progress-track" role="progressbar" aria-label="Progreso del test">
-          <div id="progress-bar" class="progress-bar"></div>
-        </div>
-        <p id="answered-count" class="answered-count"></p>
-
-        <fieldset class="question-fieldset">
-          <legend id="question-text" class="question-text"></legend>
-          <div id="options" class="options"></div>
-        </fieldset>
-
-        <div id="feedback" class="feedback" aria-live="polite" hidden></div>
-
-        <div class="quiz-controls">
-          <button id="previous-question" class="button button-tertiary" type="button">
-            ← Anterior
-          </button>
-          <button id="check-answer" class="button button-primary" type="button" disabled>
-            Comprobar
-          </button>
-          <button id="next-question" class="button button-primary" type="button" hidden>
-            Siguiente →
-          </button>
-          <button id="finish-quiz" class="button button-finish" type="button" hidden>
-            Ver resultados
-          </button>
-        </div>
-
-        <details class="question-map">
-          <summary>Ir a una pregunta</summary>
-          <nav id="question-nav" class="question-nav" aria-label="Navegación por preguntas"></nav>
-          <p class="map-legend">
-            <span class="legend-dot legend-ok"></span> Acertada
-            <span class="legend-dot legend-ko"></span> Fallada
-          </p>
-          <button id="finish-early" class="link-button" type="button">Terminar ahora y ver resultados</button>
-        </details>
-      </section>
-
-      <section id="results" class="results panel" aria-labelledby="results-title" hidden>
-        <p class="eyebrow">Resultado del test</p>
-        <h1 id="results-title">¡Test completado!</h1>
-        <div class="score-card">
-          <strong id="score-percent"></strong>
-          <span id="score-detail"></span>
-        </div>
-        <p id="result-message" class="result-message"></p>
-        <div id="category-breakdown" class="breakdown"></div>
-        <div class="result-actions">
-          <button id="retry-mistakes" class="button button-primary" type="button">
-            Repetir las falladas
-          </button>
-          <button id="review-mistakes" class="button button-secondary" type="button">
-            Revisar fallos
-          </button>
-          <button id="restart-quiz" class="button button-secondary" type="button">
-            Volver al inicio
-          </button>
-        </div>
-        <div id="review-list" class="review-list" hidden></div>
+        <nav class="tema-grid" aria-label="Temas">
+          <a class="tema-card" href="quiz.html?t=1">
+            <span class="tema-number">1</span>
+            <strong>La dirección comercial actual</strong>
+            <small>Venta, vendedor, roles de Davis, MCV, tipos de venta, R = P − D y ética.</small>
+          </a>
+          <a class="tema-card" href="quiz.html?t=2">
+            <span class="tema-number">2</span>
+            <strong>Planificación comercial</strong>
+            <small>Planes, SMART, PESTEL, DAFO, demanda, segmentación, Porter, Ansoff, 4F.</small>
+          </a>
+          <a class="tema-card" href="quiz.html?t=3">
+            <span class="tema-number">3</span>
+            <strong>Organización de las ventas</strong>
+            <small>Entrevista, 7 etapas, manual de ventas, SPIN, estructuras y KPI.</small>
+          </a>
+          <a class="tema-card" href="quiz.html?t=4">
+            <span class="tema-number">4</span>
+            <strong>Gestión del equipo de ventas</strong>
+            <small>Perfil, tipos, agentes, selección, formación, motivación, remuneración, TAM.</small>
+          </a>
+          <a class="tema-card" href="quiz.html?t=5">
+            <span class="tema-number">5</span>
+            <strong>Gestión de clientes y CRM</strong>
+            <small>Marketing masivo a uno a uno, venta transaccional/relacional, lealtad, CLV, AFV.</small>
+          </a>
+          <a class="tema-card" href="quiz.html?t=6">
+            <span class="tema-number">6</span>
+            <strong>Gestión del cliente por valor</strong>
+            <small>Churn, CAC, LTV, LTV/CAC, RFM, ABC/ABCD y desinversión.</small>
+          </a>
+          <a class="tema-card" href="quiz.html?t=7">
+            <span class="tema-number">7</span>
+            <strong>Nuevas tendencias en ventas</strong>
+            <small>Inside sales, venta consultiva, smarketing, social selling, modelos, IA.</small>
+          </a>
+          <a class="tema-card tema-card-alt" href="RESUMEN_ASIGNATURA.md">
+            <span class="tema-number">📘</span>
+            <strong>Resumen de la asignatura</strong>
+            <small>Esquema de los 7 temas con fórmulas, listas para memorizar y trampas típicas.</small>
+          </a>
+        </nav>
+        <p class="privacy-note">Atajos dentro del test: teclas 1–4 para elegir, Intro para comprobar y pasar a la siguiente.</p>
       </section>
 
       <footer class="site-footer">
-        <span>Repaso de Tema 6</span>
-        <span>Gestión del cliente en base al valor</span>
+        <span>Dirección Comercial</span>
+        <span>Temas 1–7</span>
       </footer>
     </main>
   </body>

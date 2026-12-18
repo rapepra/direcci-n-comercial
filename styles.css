@@ -835,3 +835,54 @@ h1 {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ---------------- Portada de temas ---------------- */
+
+a.header-label { text-decoration: none; }
+a.header-label:hover { color: var(--navy); }
+
+.tema-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 14px;
+  margin: 28px 0 8px;
+}
+
+.tema-card {
+  display: grid;
+  gap: 6px;
+  align-content: start;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--ink);
+  text-decoration: none;
+  transition: border-color 0.15s, transform 0.15s, box-shadow 0.15s;
+}
+
+.tema-card:hover,
+.tema-card:focus-visible {
+  border-color: var(--blue);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(20, 45, 78, 0.08);
+}
+
+.tema-card small { color: var(--muted); line-height: 1.45; }
+
+.tema-number {
+  display: inline-grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: var(--navy);
+  color: #fff;
+  font-weight: 700;
+}
+
+.tema-card-alt { background: #fff7f0; border-color: #f3d3bb; }
+.tema-card-alt .tema-number { background: var(--orange); }
+
+.site-footer a { color: inherit; }
+.site-footer a:hover { color: var(--navy); }
